@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ntokobedrijf | Strategic Facility Management</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Inter', sans-serif;
+background:#f5f7fa;
+color:#1F2A44;
+line-height:1.7;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display', serif;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* HEADER */
+header{
+background:#ffffff;
+padding:20px 0;
+border-bottom:1px solid #e3e6ea;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h2{
+font-weight:700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:#1F2A44;
+font-weight:500;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1501117716987-c8e1ecb2106f?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:0 20px;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(31,42,68,0.75);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:800px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+}
+
+.btn{
+background:#ffffff;
+color:#1F2A44;
+padding:14px 32px;
+text-decoration:none;
+font-weight:600;
+border-radius:4px;
+}
+
+/* SECTION */
+section{
+padding:100px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+font-size:32px;
+}
+
+/* ABOUT */
+.about{
+display:flex;
+gap:60px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.about img{
+width:350px;
+border-radius:8px;
+}
+
+.about-text{
+flex:1;
+}
+
+.about-text h3{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.about-text p{
+margin-bottom:15px;
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:40px;
+}
+
+.service-card{
+background:white;
+padding:40px;
+border-radius:8px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.service-card:hover{
+transform:translateY(-5px);
+}
+
+.service-card h3{
+margin-bottom:15px;
+}
+
+/* CONTACT */
+.contact{
+background:#1F2A44;
+color:white;
+}
+
+.contact-container{
+display:flex;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.contact-info{
+flex:1;
+}
+
+.contact-info p{
+margin-bottom:15px;
+}
+
+form{
+flex:1;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input, textarea{
+padding:14px;
+border:none;
+border-radius:4px;
+}
+
+textarea{
+height:120px;
+}
+
+button{
+padding:14px;
+background:#ffffff;
+color:#1F2A44;
+border:none;
+font-weight:600;
+cursor:pointer;
+border-radius:4px;
+}
+
+/* FOOTER */
+footer{
+background:#0f1a2f;
+color:white;
+text-align:center;
+padding:30px 0;
+font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero h1{
+font-size:32px;
+}
+.about{
+flex-direction:column;
+text-align:center;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<h2>Ntokobedrijf</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Strategic Hotel Operations & Facility Management Consulting</h1>
+<p>Optimising hotel performance, operational efficiency and guest experience across The Netherlands.</p>
+<a href="#contact" class="btn">Request a Consultation</a>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2 class="section-title">Meet Nwatendembe Ntoko</h2>
+<div class="about">
+<img src="your-photo.jpg" alt="Nwatendembe Ntoko">
+
+<div class="about-text">
+<h3>Facility Manager | Hospitality Operations Specialist</h3>
+
+<p>Nwatendembe Ntoko is an experienced facility manager specialising in hotel operations setup, operational auditing, and guest relations optimisation. With a strong understanding of hospitality environments, he partners with hotel leadership teams to enhance efficiency, strengthen operational structures, and elevate guest satisfaction.</p>
+
+<p>Based in Spijkenisse, The Netherlands, Nwatendembe delivers structured, results-driven consulting designed to improve profitability, operational clarity, and long-term sustainability within the hospitality sector.</p>
+
+<p><strong>Location:</strong> Spijkenisse, The Netherlands</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<h2 class="section-title">Core Services</h2>
+
+<div class="services">
+
+<div class="service-card">
+<h3>Operations Setup</h3>
+<p>Development and implementation of structured SOPs, workflow optimisation and operational frameworks tailored for hotel environments.</p>
+</div>
+
+<div class="service-card">
+<h3>Hotel Audits</h3>
+<p>Comprehensive operational and facility audits identifying inefficiencies, risk areas and strategic improvement opportunities.</p>
+</div>
+
+<div class="service-card">
+<h3>Guest Relations Strategy</h3>
+<p>Designing and refining guest experience systems to increase satisfaction, brand reputation and performance consistency.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="container">
+<h2 class="section-title">Get in Touch</h2>
+
+<div class="contact-container">
+
+<div class="contact-info">
+<p><strong>Name:</strong> Nwatendembe Ntoko</p>
+<p><strong>Phone:</strong> +31 6 85046011</p>
+<p><strong>Email:</strong> nwatendembentoko@gmail.com</p>
+<p><strong>Address:</strong> Groenewoudlaan, 3201 LP<br>Spijkenisse, The Netherlands</p>
+</div>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</div>
+</div>
+</section>
+
+<footer>
+© 2026 Ntokobedrijf | Strategic Facility Management Consulting
+</footer>
+
+</body>
+</html>
